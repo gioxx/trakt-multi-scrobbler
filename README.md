@@ -1,5 +1,11 @@
 # Trakt Multi-Scrobbler (Jellyfin → Trakt)
 
+> [!IMPORTANT]
+> **This project is superseded by [Divanarr](https://github.com/gioxx/divanarr).** Divanarr merges trakt-multi-scrobbler and watched-by-all into one app: what your household watched on Jellyfin, Plex and Tracearr, in one place, scrobbled to one or more Trakt accounts. New features land only there.
+>
+> **Moving over:** download a backup ZIP from this app, stop it, then start Divanarr with the **same** Trakt client id and secret and use *Settings → Import from trakt-multi-scrobbler*. Accounts, tokens, per-title rules, selected Jellyfin users and sync position come over, and nothing already sent is sent again. Never run both apps against the same Trakt accounts at the same time. See [the import guide](https://github.com/gioxx/divanarr#import-from-trakt-multi-scrobbler).
+
+
 [Italian version](README.IT.md)
 
 <img src="static/scrobbler_icon.webp" alt="Trakt Multi-Scrobbler Logo" width="256" />
